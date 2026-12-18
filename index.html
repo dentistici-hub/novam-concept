@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Ristrutturazione appartamenti a Torino chiavi in mano | Novam</title>
+  <meta name="description" content="Ristrutturazioni complete chiavi in mano a Torino e provincia con un solo referente, cronoprogramma scritto prima di iniziare e listino al m² pubblicato sul sito." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
+  <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "GeneralContractor",
+        "@id": "https://novamristrutturazioni.it/#organization",
+        "name": "Novam Ristrutturazioni",
+        "legalName": "Stabile S.r.l.",
+        "url": "https://novamristrutturazioni.it/",
+        "telephone": "+390110207307",
+        "email": "info@novamristrutturazioni.it",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Via Frejus 41/B",
+          "addressLocality": "Torino",
+          "addressRegion": "TO",
+          "postalCode": "10139",
+          "addressCountry": "IT"
+        },
+        "areaServed": "Torino e provincia",
+        "sameAs": [
+          "https://www.instagram.com/novam__ristrutturazioni/",
+          "https://www.facebook.com/novamristrutturazioni/"
+        ]
+      },
+      {
+        "@type": "Service",
+        "name": "Ristrutturazione completa appartamento a Torino",
+        "provider": { "@id": "https://novamristrutturazioni.it/#organization" },
+        "areaServed": "Torino e provincia",
+        "offers": [
+          { "@type": "Offer", "name": "Pacchetto Smart", "price": "550", "priceCurrency": "EUR", "unitText": "m²" },
+          { "@type": "Offer", "name": "Pacchetto Full", "price": "750", "priceCurrency": "EUR", "unitText": "m²" },
+          { "@type": "Offer", "name": "Pacchetto Excellent", "price": "990", "priceCurrency": "EUR", "unitText": "m²" },
+          { "@type": "Offer", "name": "Pacchetto Royal", "price": "1200", "priceCurrency": "EUR", "unitText": "m²" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quanto costa ristrutturare un appartamento a Torino?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Con Novam una ristrutturazione completa chiavi in mano parte da 550 euro al m² con il pacchetto Smart e arriva a 1.200 euro al m² con il pacchetto Royal. Per un appartamento di 80 m² il conto indicativo va da 44.000 euro (Smart) a 60.000 euro (Full), fino a 79.200 euro (Excellent) e 96.000 euro (Royal). Il prezzo definitivo viene scritto voce per voce dopo il sopralluogo gratuito."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Fate anche lavori piccoli, come solo il bagno o solo i pavimenti?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Novam esegue solo ristrutturazioni complete chiavi in mano. Lo studio tecnico interno e le squadre coordinate sono organizzati per cantieri integrali: su un intervento singolo al cliente conviene chiamare direttamente un artigiano."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Come funzionano pratiche edilizie e detrazioni a Torino?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lo studio tecnico interno presenta CILA o SCIA sul portale MUDE Piemonte, aggiorna il catasto, redige l'APE e prepara i documenti per la detrazione fiscale. Per il 2027 il disegno di legge di bilancio prevede il 50% per la prima casa e il 36% per le altre abitazioni su un tetto di 96.000 euro in 10 anni, da verificare sul testo definitivo in Gazzetta Ufficiale."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="pv-bar">
+    <div><strong>Concept privato v2</strong> · Bozza interna di esplorazione design e moduli interattivi (video e alcune foto ambiente provengono dai benchmark USA/Russia come segnaposto visivo; i lavori di Via Saorgio e Corso Ferrucci e i prezzi 550/750/990/1.200 sono di Novam).</div>
+    <span class="pv-badge"><i></i> NOINDEX · PREVIEW</span>
+  </div>
+
+  <!-- FLOATING GLASS HEADER -->
+  <header class="hdr" data-hdr>
+    <div class="wrap hdr__in">
+      <a class="hdr__brand" href="#top" aria-label="Novam Ristrutturazioni Home">
+        <img src="assets/logo-novam.webp" alt="Novam Ristrutturazioni" width="110" height="30" />
+      </a>
+      <nav class="hdr__nav" aria-label="Navigazione principale">
+        <a href="#prezzi">Prezzi al m²</a>
+        <a href="#dietro-i-muri">Dietro i muri</a>
+        <a href="#garanzie">Garanzie</a>
+        <a href="#pagamenti">Pagamenti SAL</a>
+        <a href="#cantieri">Cantieri Torino</a>
+      </nav>
+      <div class="hdr__right">
+        <a class="hdr__tel mono" href="tel:+390110207307">011 020 7307</a>
+        <a class="btn btn--primary btn--sm" href="#contatti">Prenota sopralluogo</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ================= HERO ================= -->
+    <section class="hero" data-theme="dark">
+      <div class="hero__bg">
+        <video autoplay muted loop playsinline poster="https://cdn3.studia-54.com/1920_header_1_e4ce0f2b11.webp">
+          <source src="https://cdn3.studia-54.com/glavnaya_obrezano_96d0bcfe6d.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="hero__grid-bg" aria-hidden="true"></div>
+
+      <div class="wrap hero__content">
+        <div class="hero__top">
+          <div>
+            <p class="eyebrow">Ristrutturazioni complete chiavi in mano · Torino e provincia</p>
+            <h1>Ristrutturi casa a Torino.<br />Prezzo al m² pubblico, <span class="serif">data scritta.</span></h1>
+            <p class="hero__sub">Un solo referente segue progetto, pratiche comunali su MUDE Piemonte, impianti e finiture. Prima di aprire il cantiere ricevi il computo voce per voce e il cronoprogramma con le date di ogni fase.</p>
+            <div class="hero__ctas">
+              <a class="btn btn--primary" href="#prezzi">Calcola budget e finiture</a>
+              <a class="btn btn--ghost-l" href="#mappa-torino">Visita un cantiere attivo</a>
+            </div>
+          </div>
+
+          <aside class="hero__card" aria-label="Dati principali Novam">
+            <div class="hero__card-head">
+              <span>Scheda rapida · Torino</span>
+              <span>Solo complete</span>
+            </div>
+            <ul class="hero__card-list">
+              <li><span>Referente unico</span><span>Lino (dal 1997 sul campo)</span></li>
+              <li><span>Listino pubblico</span><span class="mono">550 - 1.200 €/m²</span></li>
+              <li><span>Pratiche incluse</span><span>CILA/SCIA · Catasto · APE</span></li>
+              <li><span>Sede operativa</span><span>Via Frejus 41/B, Torino</span></li>
+            </ul>
+          </aside>
+        </div>
+
+        <div class="hero__proof">
+          <div class="hero__stat">
+            <b>4,1 / 5</b>
+            <span>27 recensioni su Google</span>
+          </div>
+          <div class="hero__stat">
+            <b>44k - 96k €</b>
+            <span>Fascia reale su 80 m² (4 pacchetti)</span>
+          </div>
+          <div class="hero__stat">
+            <b>1 referente</b>
+            <span>Studio tecnico e squadre coordinate</span>
+          </div>
+          <div class="hero__stat">
+            <b>0 piccoli lavori</b>
+            <span>Solo ristrutturazioni integrali</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONFIGURATOR ================= -->
+    <section class="sec sec--light" id="prezzi" data-theme="light">
+      <div class="wrap">
+        <div class="sec-head sec-head--split">
+          <div>
+            <p class="eyebrow">Quanto costa ristrutturare casa a Torino</p>
+            <h2>Calcola budget, finiture e <span class="serif">costo netto</span></h2>
+          </div>
+          <p class="lead">I prezzi arrivano dal listino ufficiale di Novam (da 550 a 1.200 €/m²). Sposta i metri quadri e cambia pacchetto per vedere subito il livello delle finiture, come si divide la spesa e quanto recuperi con la detrazione fiscale.</p>
+        </div>
+
+        <div class="cfg" data-cfg>
+          <div class="cfg__controls">
+            <div>
+              <div class="cfg__label">
+                <span>01 · Superficie appartamento</span>
+                <span class="cfg__m2-val mono"><span data-out-m2>80</span> m²</span>
+              </div>
+              <input class="cfg__range" type="range" min="40" max="200" step="5" value="80" aria-label="Superficie in metri quadri" data-in-m2 />
+            </div>
+
+            <div>
+              <div class="cfg__label"><span>02 · Tipologia stabile a Torino</span></div>
+              <div class="pills pills--3" role="group" aria-label="Tipo stabile">
+                <button type="button" class="pill" data-in-type="epoca" aria-pressed="false"><b>Palazzo d'epoca</b><small>Soffitti alti, centro/Crocetta</small></button>
+                <button type="button" class="pill" data-in-type="anni60" aria-pressed="true"><b>Anni '60 - '80</b><small>Condominio torinese standard</small></button>
+                <button type="button" class="pill" data-in-type="recente" aria-pressed="false"><b>Recente</b><small>Post 1995, impianti recenti</small></button>
+              </div>
+            </div>
+
+            <div>
+              <div class="cfg__label"><span>03 · Pacchetto Novam (listino al m²)</span></div>
+              <div class="pills pills--4" role="group" aria-label="Pacchetto">
+                <button type="button" class="pill" data-in-pack="smart" aria-pressed="false"><b>Smart</b><small>550 €/m²</small></button>
+                <button type="button" class="pill" data-in-pack="full" aria-pressed="true"><b>Full</b><small>750 €/m²</small></button>
+                <button type="button" class="pill" data-in-pack="excellent" aria-pressed="false"><b>Excellent</b><small>990 €/m²</small></button>
+                <button type="button" class="pill" data-in-pack="royal" aria-pressed="false"><b>Royal</b><small>1.200 €/m²</small></button>
+              </div>
+            </div>
+
+            <div>
+              <div class="cfg__label"><span>04 · Detrazione fiscale (tetto 96.000 € in 10 anni)</span></div>
+              <div class="pills pills--3" role="group" aria-label="Detrazione fiscale">
+                <button type="button" class="pill" data-in-ded="0.5" aria-pressed="true"><b>Prima casa 50%</b><small>DDL Bilancio 2027</small></button>
+                <button type="button" class="pill" data-in-ded="0.36" aria-pressed="false"><b>Seconda casa 36%</b><small>Altre abitazioni</small></button>
+                <button type="button" class="pill" data-in-ded="0" aria-pressed="false"><b>Senza detrazione</b><small>Costo pieno</small></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="cfg__output" aria-live="polite">
+            <div class="cfg__visual">
+              <img data-vis="smart" src="https://novamristrutturazioni.it/wp-content/uploads/2024/02/1.2-via-sanremo-scaled.webp" alt="Esempio finiture pacchetto Smart" />
+              <img data-vis="full" class="is-active" src="https://cdn.prod.website-files.com/5e41b446a7ff3206df92bc7a/6a885a782bc428a910ad529f_IND_145_Hudson_Street_11B_New_York_NY_Studio_-_5_Photos_4_20211227-134310-p-1080.webp" alt="Esempio finiture pacchetto Full" />
+              <img data-vis="excellent" src="https://cdn.prod.website-files.com/5e41b446a7ff3206df92bc7a/66e6cbe1d6d15155269a43fe_64932b9f64da57ffe15e9cd8_466%20Washington%20St%20%233E%20New%20York%2C%20NY%2010013%20%20%20%20008%20OF%2020-min-p-1600.webp" alt="Esempio finiture pacchetto Excellent" />
+              <img data-vis="royal" src="https://cdn3.studia-54.com/16h10_1aeeab9269.webp" alt="Esempio finiture pacchetto Royal" />
+              <span class="cfg__vis-tag" data-vis-label>RESA INDICATIVA · PACCHETTO FULL (750 €/m²)</span>
+              <div class="cfg__vis-chips" data-vis-chips>
+                <span>Infissi PVC inclusi</span>
+                <span>Ceramiche fino 25 €/m²</span>
+                <span>Porte interne + Blindato Cl.3</span>
+              </div>
+            </div>
+
+            <div class="cfg__numbers">
+              <div class="cfg__total-row">
+                <div>
+                  <div class="cfg__sub-label">Stima investimento · <span data-out-pname>Full</span></div>
+                  <div class="cfg__total"><span data-out-tot>60.000</span> €</div>
+                </div>
+                <div class="cfg__net-pill">
+                  <small>Costo netto post detrazione</small>
+                  <strong><span data-out-net>30.000</span> €</strong>
+                </div>
+              </div>
+
+              <div>
+                <div class="cfg__sub-label">Dove vanno i tuoi soldi (ripartizione indicativa)</div>
+                <div class="bbar__track">
+                  <div class="bbar__seg" data-seg="0" style="width:32%;background:var(--amber)"></div>
+                  <div class="bbar__seg" data-seg="1" style="width:28%;background:var(--cyan)"></div>
+                  <div class="bbar__seg" data-seg="2" style="width:26%;background:var(--brass)"></div>
+                  <div class="bbar__seg" data-seg="3" style="width:14%;background:var(--emerald)"></div>
+                </div>
+                <div class="bbar__legend" data-bbar-legend>
+                  <span><em><i style="background:var(--amber)"></i>Impianti</em><strong class="mono">19.200 €</strong></span>
+                  <span><em><i style="background:var(--cyan)"></i>Murature e massetti</em><strong class="mono">16.800 €</strong></span>
+                  <span><em><i style="background:var(--brass)"></i>Finiture e infissi</em><strong class="mono">15.600 €</strong></span>
+                  <span><em><i style="background:var(--emerald)"></i>Progetto e pratiche</em><strong class="mono">8.400 €</strong></span>
+                </div>
+              </div>
+
+              <div class="cfg__meta-rows">
+                <div><span>Detrazione recuperata in 10 anni</span><strong>- <span data-out-ded>30.000</span> € (<span data-out-rate>3.000</span> €/anno)</strong></div>
+                <div><span>Durata indicativa cantiere (stima da confermare con Novam)</span><strong data-out-weeks>10 - 12 settimane</strong></div>
+              </div>
+
+              <p class="cfg__note" data-out-note>Stabile anni '60-'80: di solito gli impianti vanno rifatti integralmente e gli orari del condominio entrano nel cronoprogramma prima dell'avvio. IVA da confermare sul computo.</p>
+
+              <div class="cfg__actions">
+                <a class="btn btn--primary" href="#contatti" data-cfg-send="sopralluogo">Blocca stima e fissa sopralluogo</a>
+                <a class="btn btn--ghost-l" href="#contatti" data-cfg-send="capitolato">Ricevi capitolato su WhatsApp</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4-TIER COMPARATOR ================= -->
+    <section class="sec sec--sand" id="pacchetti" data-theme="light">
+      <div class="wrap">
+        <div class="cmp-bar">
+          <div>
+            <p class="eyebrow">Confronto pacchetti Novam</p>
+            <h2>Cosa cambia tra <span class="mono">550</span> e <span class="mono">1.200</span> €/m²</h2>
+          </div>
+          <label class="switch">
+            <input type="checkbox" data-cmp-diff />
+            <span class="switch__ui"></span>
+            <span>Mostra solo le differenze</span>
+          </label>
+        </div>
+
+        <p class="scroll-hint">Scorri la tabella verso destra per confrontare tutti i 4 pacchetti.</p>
+        <div class="cmp-wrap" data-cmp>
+          <table class="cmp-tbl">
+            <thead>
+              <tr>
+                <th>Voci incluse nel listino Novam · <span class="mono" data-cmp-m2>80</span> m²</th>
+                <th>Smart<br /><span class="mono">550 €/m²</span><br /><span class="cmp-tot" data-cmp-tot="550">44.000 €</span></th>
+                <th class="is-hl">Full<br /><span class="mono">750 €/m²</span><br /><span class="cmp-tot" data-cmp-tot="750">60.000 €</span></th>
+                <th>Excellent<br /><span class="mono">990 €/m²</span><br /><span class="cmp-tot" data-cmp-tot="990">79.200 €</span></th>
+                <th>Royal<br /><span class="mono">1.200 €/m²</span><br /><span class="cmp-tot" data-cmp-tot="1200">96.000 €</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="grp"><th colspan="5">Progetto e cantiere</th></tr>
+              <tr data-same><th>Progetto e pratica edilizia (CILA/SCIA)</th><td class="ok">Incluso</td><td class="ok is-hl">Incluso</td><td class="ok">Incluso</td><td class="ok">Incluso</td></tr>
+              <tr data-same><th>Allestimento, demolizioni, smaltimenti e massetti</th><td class="ok">Incluso</td><td class="ok is-hl">Incluso</td><td class="ok">Incluso</td><td class="ok">Incluso</td></tr>
+              <tr><th>3 proposte progettuali a scelta</th><td class="no">-</td><td class="no is-hl">-</td><td class="ok">Incluso</td><td class="ok">Incluso</td></tr>
+              <tr><th>Render 3D e architetto dedicato</th><td class="no">-</td><td class="no is-hl">-</td><td class="no">-</td><td class="ok">Incluso</td></tr>
+
+              <tr class="grp"><th colspan="5">Impianti e comfort</th></tr>
+              <tr><th>Impianto elettrico</th><td>Livello 1</td><td class="is-hl">Livello 1</td><td class="ok">Domotico</td><td class="ok">Domotico</td></tr>
+              <tr data-same><th>Impianto idraulico completo</th><td class="ok">Incluso</td><td class="ok is-hl">Incluso</td><td class="ok">Incluso</td><td class="ok">Incluso</td></tr>
+              <tr><th>Climatizzazione</th><td>Predisposizione</td><td class="is-hl">Predisposizione</td><td class="ok">Con split</td><td class="ok">Canalizzato</td></tr>
+              <tr><th>Motorizzazione tapparelle</th><td class="no">-</td><td class="no is-hl">-</td><td class="ok">Incluso</td><td class="ok">Incluso</td></tr>
+              <tr><th>Impianto antifurto</th><td class="no">-</td><td class="no is-hl">-</td><td class="no">-</td><td class="ok">Incluso</td></tr>
+
+              <tr class="grp"><th colspan="5">Finiture, infissi e porte</th></tr>
+              <tr><th>Ceramiche e maioliche (fornitura)</th><td class="no">A parte</td><td class="is-hl">Fino 25 €/m²</td><td>Fino 25 €/m²</td><td class="ok">Fino 50 €/m²</td></tr>
+              <tr><th>Sanitari e rubinetterie</th><td class="no">A parte</td><td class="is-hl">Standard</td><td class="ok">Linea lusso</td><td class="ok">Linea lusso</td></tr>
+              <tr><th>Infissi esterni</th><td class="no">A parte</td><td class="is-hl">PVC</td><td class="ok">Alluminio</td><td class="ok">Legno / Alluminio</td></tr>
+              <tr><th>Porte interne e portoncino blindato</th><td class="no">A parte</td><td class="is-hl">Cieche + Cl.3</td><td class="ok">Inserti vetro + Cl.4</td><td class="ok">Lusso + Cl.4 elettronico</td></tr>
+              <tr><th>Cartongessi, controsoffitti e decorazioni</th><td>Classica</td><td class="is-hl">Classica</td><td class="ok">Cartongesso + effetti</td><td class="ok">Muratura + carta parati</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SHOWSTOPPER: LIDAR UNDER-THE-WALL SCANNER ================= -->
+    <section class="sec sec--dark" id="dietro-i-muri" data-theme="dark">
+      <div class="wrap">
+        <div class="sec-head sec-head--split">
+          <div>
+            <p class="eyebrow">Dietro i muri · Standard impiantistico</p>
+            <h2>Quello che conta si chiude <span class="serif">prima</span> delle piastrelle</h2>
+          </div>
+          <p class="lead">Un soggiorno appena tinteggiato viene bene in qualsiasi foto. La tenuta della casa nei dieci anni successivi dipende da quadro elettrico, collettori idraulici, guaine e posa degli infissi. Trascina la lama laser o cambia livello di scansione per ispezionare lo schema tecnico sotto intonaco.</p>
+        </div>
+
+        <div class="lidar-shell" data-lidar>
+          <div class="lidar-viewport" data-lidar-vp>
+            <img class="lidar-photo" src="https://cdn.prod.website-files.com/5e41b446a7ff3206df92bc7a/5e41d047c5280646462156eb_gallery-mainbanner.jpg" alt="Ambiente finito prima della scansione sotto intonaco" />
+
+            <!-- Under-the-wall LiDAR Point Cloud + Perspective MEP Layer -->
+            <div class="lidar-scan-layer" data-lidar-layer>
+              <canvas class="lidar-canvas" data-lidar-canvas></canvas>
+              <svg class="lidar-svg" viewBox="0 0 100 62.5" preserveAspectRatio="none" aria-hidden="true">
+                <!-- Architectural structural wireframe -->
+                <g stroke="rgba(87,199,255,0.22)" stroke-width="0.18" fill="none">
+                  <path d="M0 10 L100 10 M0 52 L100 52 M18 10 L18 52 M78 10 L78 52" />
+                  <path d="M18 10 L0 0 M78 10 L100 0 M18 52 L0 62.5 M78 52 L100 62.5" />
+                </g>
+
+                <!-- Electrical conduits (amber) -->
+                <g class="mep-layer mep-el" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="13" y="18" width="7" height="10" rx="0.6" stroke="#f5b942" stroke-width="0.45" fill="rgba(245,185,66,0.12)" />
+                  <path d="M16.5 18 V12 H52 V15 M16.5 28 V42 H30 M20 23 H46 V34 H55 M52 12 H86 V24" stroke="#f5b942" stroke-width="0.45" class="mep-flow" />
+                  <circle cx="16.5" cy="23" r="0.9" fill="#f5b942" />
+                  <circle cx="30" cy="42" r="0.7" fill="#f5b942" />
+                  <circle cx="55" cy="34" r="0.7" fill="#f5b942" />
+                  <text x="11.5" y="16.5" fill="#f5b942" font-size="1.9" font-family="JetBrains Mono, monospace">QUADRO DIN · D.M.37/08</text>
+                </g>
+
+                <!-- Plumbing hot & cold manifolds (cyan + coral) -->
+                <g class="mep-layer mep-water" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="47" y="39" width="9" height="4.5" rx="0.6" stroke="#57c7ff" stroke-width="0.45" fill="rgba(87,199,255,0.14)" />
+                  <path d="M51.5 43.5 V54 H22 V47 M53.5 43.5 V56 H72 V44" stroke="#57c7ff" stroke-width="0.48" class="mep-flow" />
+                  <path d="M49.5 43.5 V52.5 H24 V47 M55 43.5 V54.5 H70 V44" stroke="#ff6b6b" stroke-width="0.42" class="mep-flow" />
+                  <text x="45" y="37.8" fill="#57c7ff" font-size="1.85" font-family="JetBrains Mono, monospace">COLLETTORI · TEST 6.0 BAR</text>
+                </g>
+
+                <!-- Waterproofing membrane (emerald) -->
+                <g class="mep-layer mep-waterproof" fill="none">
+                  <polygon points="20,49 74,49 84,60 10,60" fill="rgba(72,213,151,0.14)" stroke="#48d597" stroke-width="0.35" stroke-dasharray="1.2 0.8" />
+                  <text x="23" y="58.4" fill="#48d597" font-size="1.85" font-family="JetBrains Mono, monospace">GUAINA IMPERMEABILE + MASSETTO ACUSTICO</text>
+                </g>
+
+                <!-- Ducted HVAC & window thermal break -->
+                <g class="mep-layer mep-hvac" fill="none">
+                  <rect x="24" y="10" width="44" height="3.2" rx="0.5" stroke="#c8a46b" stroke-width="0.38" fill="rgba(200,164,107,0.12)" />
+                  <rect x="81" y="16" width="13" height="27" rx="0.5" stroke="#f2efe9" stroke-width="0.42" stroke-dasharray="1 0.7" />
+                  <text x="25" y="16.2" fill="#c8a46b" font-size="1.75" font-family="JetBrains Mono, monospace">CANALIZZAZIONE CLIMA (ROYAL)</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="lidar-beam" aria-hidden="true"></div>
+            <button type="button" class="lidar-handle" data-lidar-handle role="slider" aria-label="Trascina la lama di scansione sotto intonaco" aria-valuemin="0" aria-valuemax="100" aria-valuenow="56">&lt;&gt;</button>
+
+            <!-- Telemetry HUD -->
+            <div class="lidar-hud-top">
+              <span class="hud-chip"><i class="hud-dot"></i> SCHEMA IMPIANTI · <span data-lidar-coords>X 3.42m · Z 2.95m</span></span>
+              <span class="hud-chip" data-lidar-status>LIVELLO: SCHEMA COMPLETO</span>
+            </div>
+
+            <!-- Interactive Engineering Spots -->
+            <button type="button" class="lidar-spot is-on" style="--x:17%;--y:37%;--spot-c:var(--amber)" data-spot="0" aria-label="Quadro elettrico">01</button>
+            <button type="button" class="lidar-spot" style="--x:52%;--y:66%;--spot-c:var(--cyan)" data-spot="1" aria-label="Collettori idraulici">02</button>
+            <button type="button" class="lidar-spot" style="--x:40%;--y:85%;--spot-c:var(--emerald)" data-spot="2" aria-label="Guaina impermeabile">03</button>
+            <button type="button" class="lidar-spot" style="--x:48%;--y:20%;--spot-c:var(--brass)" data-spot="3" aria-label="Climatizzazione">04</button>
+            <button type="button" class="lidar-spot" style="--x:87%;--y:44%;--spot-c:#f2efe9" data-spot="4" aria-label="Infissi taglio termico">05</button>
+
+            <div class="lidar-hud-bot">
+              <div class="lidar-modes" role="group" aria-label="Modalità scansione">
+                <button type="button" data-lidar-mode="scan" aria-pressed="true">Scansione LiDAR</button>
+                <button type="button" data-lidar-mode="el" aria-pressed="false">Solo elettrico</button>
+                <button type="button" data-lidar-mode="water" aria-pressed="false">Idraulico e guaine</button>
+                <button type="button" data-lidar-mode="finished" aria-pressed="false">Casa finita</button>
+              </div>
+              <span class="hud-chip">SCHEMA TECNICO ILLUSTRATIVO</span>
+            </div>
+          </div>
+
+          <aside class="lidar-panel">
+            <div class="lidar-panel__head">
+              <span>Protocollo impiantistico</span>
+              <span>5 controlli</span>
+            </div>
+            <ul class="lidar-list">
+              <li class="lidar-item is-on" data-spot-item="0">
+                <button type="button" data-spot="0">
+                  <span><i class="lidar-item__dot" style="background:var(--amber)"></i>01 · Quadro elettrico e linee</span>
+                  <small class="mono">D.M. 37/08</small>
+                </button>
+                <div class="lidar-item__body">
+                  Impianto di Livello 1 nei pacchetti Smart e Full, domotico da Excellent in su. Linee separate per forno, piano cottura, lavatrice e clima, con dichiarazione di conformità consegnata a fine cantiere.
+                  <span class="lidar-item__tag">INCLUSO IN TUTTI I PACCHETTI</span>
+                </div>
+              </li>
+              <li class="lidar-item" data-spot-item="1">
+                <button type="button" data-spot="1">
+                  <span><i class="lidar-item__dot" style="background:var(--cyan)"></i>02 · Impianto idraulico e collaudo</span>
+                  <small class="mono">6.0 BAR</small>
+                </button>
+                <div class="lidar-item__body">
+                  Rifacimento integrale delle tubazioni di carico e scarico in bagno e cucina. Prima di richiudere le tracce fotografiamo ogni passaggio tubi così sai sempre dove forare in futuro. [Da confermare con Novam: dettagli prova pressione e collettori].
+                  <span class="lidar-item__tag">FOTO TRACCE PRIMA DELLA CHIUSURA</span>
+                </div>
+              </li>
+              <li class="lidar-item" data-spot-item="2">
+                <button type="button" data-spot="2">
+                  <span><i class="lidar-item__dot" style="background:var(--emerald)"></i>03 · Massetti e impermeabilizzazione</span>
+                  <small class="mono">BAGNI</small>
+                </button>
+                <div class="lidar-item__body">
+                  Rifacimento massetti incluso in tutti i pacchetti. Nei bagni e nelle docce filo pavimento la guaina impermeabilizzante previene infiltrazioni al piano di sotto. [Da confermare: scheda materiale guaina usata da Novam].
+                  <span class="lidar-item__tag">VERIFICA QUOTE E PENDENZE</span>
+                </div>
+              </li>
+              <li class="lidar-item" data-spot-item="3">
+                <button type="button" data-spot="3">
+                  <span><i class="lidar-item__dot" style="background:var(--brass)"></i>04 · Climatizzazione e teleriscaldamento</span>
+                  <small class="mono">TORINO</small>
+                </button>
+                <div class="lidar-item__body">
+                  Predisposizione inclusa in Smart e Full, macchina con split in Excellent, canalizzazione a controsoffitto nel Royal. Sui condomini torinesi con teleriscaldamento gestiamo l'adeguamento dei radiatori e delle valvole. [Da confermare con Novam] <span class="lidar-item__tag">ADATTO A CONDOMINI TORINO</span>
+                </div>
+              </li>
+              <li class="lidar-item" data-spot-item="4">
+                <button type="button" data-spot="4">
+                  <span><i class="lidar-item__dot" style="background:#f2efe9"></i>05 · Infissi e taglio termico</span>
+                  <small class="mono">FULL+</small>
+                </button>
+                <div class="lidar-item__body">
+                  Sostituzione infissi esterni inclusa dal pacchetto Full (PVC), alluminio in Excellent, legno e alluminio nel Royal, insieme al portoncino blindato Classe 3 o Classe 4.
+                  <span class="lidar-item__tag">DAL PACCHETTO FULL IN SU</span>
+                </div>
+              </li>
+            </ul>
+            <p class="lidar-footnote">In produzione le 5 schede mostrano macro reali scattate sui cantieri Novam a muro aperto.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6 FEARS -> 6 WRITTEN GUARANTEES ================= -->
+    <section class="sec sec--dark-2" id="garanzie" data-theme="dark">
+      <div class="wrap">
+        <div class="sec-head sec-head--split">
+          <div>
+            <p class="eyebrow">I 6 dubbi reali di chi ristruttura</p>
+            <h2>Clicca la tua paura, leggi la <span class="serif">regola scritta</span></h2>
+          </div>
+          <p class="lead">Prima di spendere 50.000 euro le domande sono sempre le stesse sei. Qui trovi come le gestisce il contratto e quali verifiche facciamo in cantiere.</p>
+        </div>
+
+        <div class="fears-grid">
+          <button type="button" class="fear-card" data-fear aria-pressed="false">
+            <div class="fear-card__top"><span>01 / BUDGET</span><span class="fear-card__status">PAURA</span></div>
+            <div class="fear-card__front">
+              <h3>"A metà cantiere saltano fuori 15.000 € di extra non previsti."</h3>
+              <p>Preventivi scritti "a corpo" su una pagina sola che lasciano fuori demolizioni, smaltimenti e pratiche.</p>
+            </div>
+            <div class="fear-card__back">
+              <h3>Computo voce per voce prima dell'avvio</h3>
+              <p>Ogni lavorazione e ogni fornitura sono elencate nel preventivo dopo il rilievo. Nessuna variante extra parte senza la tua approvazione scritta.</p>
+            </div>
+            <div class="fear-card__foot"><span>Clicca per aprire la garanzia</span><span>-&gt;</span></div>
+          </button>
+
+          <button type="button" class="fear-card" data-fear aria-pressed="false">
+            <div class="fear-card__top"><span>02 / TEMPI</span><span class="fear-card__status">PAURA</span></div>
+            <div class="fear-card__front">
+              <h3>"Promettono tre mesi e ne passano sei mentre pago l'affitto."</h3>
+              <p>Artigiani che non si parlano e lasciano il cantiere fermo settimane in attesa del turno successivo.</p>
+            </div>
+            <div class="fear-card__back">
+              <h3>Cronoprogramma scritto con date di fase</h3>
+              <p>Ricevi il calendario scritto delle lavorazioni prima di iniziare, con Lino come unico coordinatore. [Da confermare con Novam: importo penale scritta su ritardi].</p>
+            </div>
+            <div class="fear-card__foot"><span>Clicca per aprire la garanzia</span><span>-&gt;</span></div>
+          </button>
+
+          <button type="button" class="fear-card" data-fear aria-pressed="false">
+            <div class="fear-card__top"><span>03 / IMPIANTI</span><span class="fear-card__status">PAURA</span></div>
+            <div class="fear-card__front">
+              <h3>"Sotto le piastrelle lavorano male e quando chiudono non si vede più nulla."</h3>
+              <p>Perdite d'acqua o prese sottodimensionate che escono fuori dopo un anno a casa abitata.</p>
+            </div>
+            <div class="fear-card__back">
+              <h3>Collaudo e foto delle tracce prima di chiudere</h3>
+              <p>Tutti gli impianti vengono collaudati e documentati prima di chiudere le pareti. Alla consegna ricevi le Dichiarazioni di Conformità D.M. 37/08.</p>
+            </div>
+            <div class="fear-card__foot"><span>Clicca per aprire la garanzia</span><span>-&gt;</span></div>
+          </button>
+
+          <button type="button" class="fear-card" data-fear aria-pressed="false">
+            <div class="fear-card__top"><span>04 / MATERIALI</span><span class="fear-card__status">PAURA</span></div>
+            <div class="fear-card__front">
+              <h3>"In showroom scelgo una finitura e in cantiere montano un'altra cosa."</h3>
+              <p>Capitolati vaghi dove "gres porcellanato" può voler dire qualunque fascia di qualità.</p>
+            </div>
+            <div class="fear-card__back">
+              <h3>Scelta guidata in showroom e codici in capitolato</h3>
+              <p>Ti accompagniamo negli showroom partner e scriviamo marche, serie e massimali al m² (25 € o 50 €/m²) direttamente nel capitolato firmato. [Da confermare con Novam: marche e serie scritte nel capitolato]</p>
+            </div>
+            <div class="fear-card__foot"><span>Clicca per aprire la garanzia</span><span>-&gt;</span></div>
+          </button>
+
+          <button type="button" class="fear-card" data-fear aria-pressed="false">
+            <div class="fear-card__top"><span>05 / CONDOMINIO</span><span class="fear-card__status">PAURA</span></div>
+            <div class="fear-card__front">
+              <h3>"Polvere nelle scale, ascensore rigato e liti con l'amministratore."</h3>
+              <p>Nei palazzi di Torino il regolamento condominiale sugli orari e sulle parti comuni blocca subito chi lavora male.</p>
+            </div>
+            <div class="fear-card__back">
+              <h3>Protezione parti comuni e pratiche gestite da noi</h3>
+              <p>Dal primo giorno proteggiamo ascensore e androne, rispettiamo gli orari del condominio e gestiamo tutte le pratiche comunali sul portale MUDE Piemonte.</p>
+            </div>
+            <div class="fear-card__foot"><span>Clicca per aprire la garanzia</span><span>-&gt;</span></div>
+          </button>
+
+          <button type="button" class="fear-card" data-fear aria-pressed="false">
+            <div class="fear-card__top"><span>06 / CONTROLLO</span><span class="fear-card__status">PAURA</span></div>
+            <div class="fear-card__front">
+              <h3>"Lavoro tutto il giorno e non posso passare in cantiere ogni mattina."</h3>
+              <p>Scoprire un errore solo a fine mese quando ormai è tardi per correggerlo senza spaccare.</p>
+            </div>
+            <div class="fear-card__back">
+              <h3>Aggiornamenti settimanali e controllo dal telefono</h3>
+              <p>Ogni settimana ricevi foto, avanzamento percentuale e lista delle attività della settimana seguente. [Proposta: telecamera 4G in cantiere per timelapse live].</p>
+            </div>
+            <div class="fear-card__foot"><span>Clicca per aprire la garanzia</span><span>-&gt;</span></div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SAL MILESTONES + LIVE 4G MONITOR ================= -->
+    <section class="sec sec--light" id="pagamenti" data-theme="light">
+      <div class="wrap">
+        <div class="sec-head sec-head--split">
+          <div>
+            <p class="eyebrow">Pagamenti e controllo avanzamento</p>
+            <h2>Paghi a fase verificata, <span class="serif">mai al buio</span></h2>
+          </div>
+          <p class="lead">Ogni tranche di pagamento (SAL) scatta dopo il controllo dei lavori eseguiti in quella fase. Seleziona uno step per vedere cosa verifichi insieme a Lino prima di sbloccare il passaggio successivo. [Percentuali esatte da confermare con Novam]. [Da confermare con Novam: pagamento per fasi e percentuali delle rate]</p>
+        </div>
+
+        <div class="sal-grid" data-sal>
+          <div class="sal-steps" role="tablist" aria-label="Fasi pagamento e collaudo">
+            <button type="button" class="sal-step" data-sal-idx="0" aria-pressed="true">
+              <span class="sal-step__num">01</span>
+              <span class="sal-step__title">Progetto, pratiche MUDE e avvio cantiere</span>
+              <span class="sal-step__pct">20%</span>
+              <span class="sal-step__detail">Rilievo definitivo, presentazione CILA/SCIA, protezione parti comuni e demolizioni.</span>
+            </button>
+            <button type="button" class="sal-step" data-sal-idx="1" aria-pressed="false">
+              <span class="sal-step__num">02</span>
+              <span class="sal-step__title">Impianti a muro aperto e collaudo</span>
+              <span class="sal-step__pct">25%</span>
+              <span class="sal-step__detail">Posa linee elettriche e idrauliche, prova di tenuta e invio foto delle tracce prima della chiusura.</span>
+            </button>
+            <button type="button" class="sal-step" data-sal-idx="2" aria-pressed="false">
+              <span class="sal-step__num">03</span>
+              <span class="sal-step__title">Massetti, guaine e posa pavimenti</span>
+              <span class="sal-step__pct">25%</span>
+              <span class="sal-step__detail">Stesura massetti, impermeabilizzazione bagni, rivestimenti e cartongessi finiti.</span>
+            </button>
+            <button type="button" class="sal-step" data-sal-idx="3" aria-pressed="false">
+              <span class="sal-step__num">04</span>
+              <span class="sal-step__title">Infissi, porte interne e tinteggiatura</span>
+              <span class="sal-step__pct">20%</span>
+              <span class="sal-step__detail">Montaggio serramenti, porte interne, sanitari, placche elettriche e decorazioni.</span>
+            </button>
+            <button type="button" class="sal-step" data-sal-idx="4" aria-pressed="false">
+              <span class="sal-step__num">05</span>
+              <span class="sal-step__title">Collaudo finale, chiavi e conformità</span>
+              <span class="sal-step__pct">10%</span>
+              <span class="sal-step__detail">Pulizia fine cantiere, verbale di consegna, D.M. 37/08, chiusura pratiche e fascicolo detrazioni.</span>
+            </button>
+          </div>
+
+          <aside class="sal-monitor" aria-live="polite">
+            <div class="cam-frame">
+              <img data-sal-img src="https://novamristrutturazioni.it/wp-content/uploads/2024/01/via-saorgio-camera-prima.webp" alt="Anteprima monitoraggio fase cantiere" />
+              <div class="cam-overlay">
+                <span class="cam-live"><i></i> CAM CANTIERE · REPORT SETTIMANALE</span>
+                <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:1rem">
+                  <strong data-sal-title style="font-size:0.95rem">Fase 01 · Avvio e demolizioni</strong>
+                  <span class="mono" data-sal-week style="font-size:0.75rem;color:var(--brass)">SETT. 1 - 2</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="sal-check-box">
+              <strong>Verifiche prima dello sblocco SAL</strong>
+              <ul class="sal-check-list" data-sal-checks>
+                <li>Protocollo CILA/SCIA presentato su MUDE Piemonte</li>
+                <li>Protezione ascensore e scale condominiali posata</li>
+                <li>Demolizioni e smaltimento macerie completati</li>
+              </ul>
+            </div>
+
+            <p style="margin:0;font-size:0.8rem;color:var(--mute-l)">Proposta operativa: installazione di una telecamera 4G in cantiere per vedere l'avanzamento dal telefono e ricevere il timelapse a fine lavori.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CASE STUDIES + FLOORPLAN + TORINO MAP ================= -->
+    <section class="sec sec--dark" id="cantieri" data-theme="dark">
+      <div class="wrap">
+        <div class="sec-head sec-head--split">
+          <div>
+            <p class="eyebrow">Cantieri consegnati a Torino</p>
+            <h2>Prima, dopo e <span class="serif">planimetria</span> reale</h2>
+          </div>
+          <p class="lead">Trascina il cursore su Via Saorgio per confrontare la stanza prima e dopo i lavori, poi confronta la ridistribuzione interna sulla planimetria.</p>
+        </div>
+
+        <div class="ba-grid">
+          <div class="ba-box" data-ba>
+            <img src="https://novamristrutturazioni.it/wp-content/uploads/2024/01/via-saorgio-camera-prima.webp" alt="Via Saorgio prima dei lavori" />
+            <div class="ba-after" data-ba-after>
+              <img src="https://novamristrutturazioni.it/wp-content/uploads/2024/01/via-saorgio-camera-dopo.webp" alt="Via Saorgio dopo la ristrutturazione Novam" />
+            </div>
+            <span class="ba-tag ba-tag--l">Prima</span>
+            <span class="ba-tag ba-tag--r">Dopo</span>
+            <div class="ba-line"></div>
+            <button type="button" class="ba-knob" data-ba-knob role="slider" aria-label="Confronta prima e dopo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="52">&lt;&gt;</button>
+          </div>
+
+          <aside class="fp-card" data-fp>
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <h3 style="margin:0">Via Saorgio · Torino</h3>
+              <span class="mono" style="font-size:0.74rem;color:var(--brass)">MADONNA DI CAMPAGNA</span>
+            </div>
+            <div class="fp-tabs" role="group" aria-label="Confronto planimetria">
+              <button type="button" data-fp-mode="old" aria-pressed="false">Stato di fatto</button>
+              <button type="button" data-fp-mode="new" aria-pressed="true">Nuovo progetto</button>
+            </div>
+            <div class="fp-svg-box">
+              <!-- Illustrative Torino trilocale before/after floorplan toggle -->
+              <svg viewBox="0 0 360 220" aria-label="Planimetria stato di fatto e nuovo progetto">
+                <rect width="360" height="220" fill="#0c0e11" />
+                <rect x="20" y="18" width="320" height="184" fill="none" stroke="#f2efe9" stroke-width="2.5" />
+                <!-- Old closed layout -->
+                <g data-fp-old style="display:none" stroke="#9ca0a8" stroke-width="1.8" fill="none">
+                  <path d="M135 18 V202 M20 112 H135 M135 128 H340 M230 18 V128" />
+                  <path d="M135 55 V128" stroke="#d9383a" stroke-width="2.5" stroke-dasharray="5 3" />
+                  <text x="42" y="68" fill="#9ca0a8" stroke="none" font-size="10" font-family="JetBrains Mono">TINELLO CHIUSO</text>
+                  <text x="42" y="162" fill="#9ca0a8" stroke="none" font-size="10" font-family="JetBrains Mono">CUCININO</text>
+                  <text x="150" y="76" fill="#9ca0a8" stroke="none" font-size="10" font-family="JetBrains Mono">INGRESSO</text>
+                  <text x="248" y="76" fill="#9ca0a8" stroke="none" font-size="10" font-family="JetBrains Mono">CAMERA</text>
+                  <text x="210" y="172" fill="#9ca0a8" stroke="none" font-size="10" font-family="JetBrains Mono">BAGNO STRETTO</text>
+                </g>
+                <!-- New open layout -->
+                <g data-fp-new stroke="#c8a46b" stroke-width="2" fill="none">
+                  <path d="M200 18 V202 M200 124 H340 M265 124 V202" />
+                  <rect x="34" y="34" width="142" height="152" fill="rgba(200,164,107,0.08)" stroke="none" />
+                  <text x="48" y="106" fill="#f2efe9" stroke="none" font-size="11" font-family="JetBrains Mono">LIVING + CUCINA OPEN</text>
+                  <text x="48" y="122" fill="#c8a46b" stroke="none" font-size="9" font-family="JetBrains Mono">TRAMEZZO DEMOLITO</text>
+                  <text x="224" y="76" fill="#f2efe9" stroke="none" font-size="10" font-family="JetBrains Mono">CAMERA MATR.</text>
+                  <text x="210" y="168" fill="#f2efe9" stroke="none" font-size="9" font-family="JetBrains Mono">BAGNO</text>
+                  <text x="278" y="168" fill="#48d597" stroke="none" font-size="9" font-family="JetBrains Mono">LAVAND.</text>
+                </g>
+              </svg>
+            </div>
+            <div class="fp-specs">
+              <div><small>Superficie</small><strong>[m² da confermare]</strong></div>
+              <div><small>Intervento</small><strong>Chiavi in mano</strong></div>
+              <div><small>Tempi</small><strong>[Sett. reali]</strong></div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="proj-grid">
+          <article class="proj-card">
+            <div class="proj-card__img">
+              <img src="https://novamristrutturazioni.it/wp-content/uploads/2025/11/novam-ristrutturazioni-corso-ferrucci-01.jpg" alt="Appartamento ristrutturato in Corso Ferrucci a Torino" loading="lazy" />
+              <span class="proj-card__badge">CIT TURIN · TORINO</span>
+            </div>
+            <div class="proj-card__body">
+              <h3>Corso Ferrucci</h3>
+              <span>Ristrutturazione completa · Progetto, impianti e finiture</span>
+            </div>
+          </article>
+
+          <article class="proj-card">
+            <div class="proj-card__img">
+              <img src="https://novamristrutturazioni.it/wp-content/uploads/2024/02/1.2-via-sanremo-scaled.webp" alt="Appartamento ristrutturato in Via Sanremo a Torino" loading="lazy" />
+              <span class="proj-card__badge">MIRAFIORI NORD · TORINO</span>
+            </div>
+            <div class="proj-card__body">
+              <h3>Via Sanremo</h3>
+              <span>Soggiorno con angolo cottura, impianti e camera</span>
+            </div>
+          </article>
+
+          <article class="proj-card">
+            <div class="proj-card__img">
+              <img src="https://novamristrutturazioni.it/wp-content/uploads/2024/01/soggiorno-bruino.webp" alt="Appartamento ristrutturato a Bruino" loading="lazy" />
+              <span class="proj-card__badge">BRUINO · PROVINCIA DI TORINO</span>
+            </div>
+            <div class="proj-card__body">
+              <h3>Bruino</h3>
+              <span>Zona giorno, bagno e rifacimento finiture</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- TORINO INTERACTIVE MAP + LIVE SITE VISIT -->
+        <div class="map-shell" id="mappa-torino" data-wmap>
+          <div class="map-canvas" data-map-canvas aria-label="Mappa dei cantieri Novam a Torino"></div>
+          <div class="map-side">
+            <ul class="map-list" data-map-list>
+              <li><button type="button" class="is-on" data-pin="0"><span class="mono">01</span><strong>Via Saorgio</strong><small>Madonna di Campagna</small></button></li>
+              <li><button type="button" data-pin="1"><span class="mono">02</span><strong>Corso Ferrucci</strong><small>Cit Turin</small></button></li>
+              <li><button type="button" data-pin="2"><span class="mono">03</span><strong>Via Sanremo</strong><small>Mirafiori Nord</small></button></li>
+              <li><button type="button" data-pin="3"><span class="mono">04</span><strong>Via Buenos Aires</strong><small>Santa Rita</small></button></li>
+              <li><button type="button" data-pin="4"><span class="mono">05</span><strong>Via La Thuile</strong><small>Pozzo Strada</small></button></li>
+              <li><button type="button" data-pin="5"><span class="mono">06</span><strong>Via Guido Reni</strong><small>Mirafiori Nord</small></button></li>
+              <li><button type="button" data-pin="6"><span class="mono">07</span><strong>Bruino</strong><small>Cintura ovest (TO)</small></button></li>
+            </ul>
+
+            <div class="visit-card">
+              <span class="mono" style="font-size:0.7rem;color:var(--brass);text-transform:uppercase">Prima di firmare</span>
+              <h3 style="margin:0;color:#fff">Vieni 20 minuti su un cantiere aperto</h3>
+              <p>Puoi vedere dal vivo come lavorano le nostre squadre a Torino: pulizia del cantiere, protezione delle scale e posa degli impianti prima della chiusura. [Da confermare disponibilità visite con Lino].</p>
+              <a class="btn btn--brass btn--sm" href="#contatti" data-visit-btn>Prenota visita in cantiere</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COSA NON FACCIAMO + CHI SIAMO ONESTO ================= -->
+    <section class="sec sec--light" id="chi-siamo" data-theme="light">
+      <div class="wrap">
+        <div class="notdo-grid">
+          <div>
+            <p class="eyebrow">Selezione dei lavori</p>
+            <h2>Solo ristrutturazioni <span class="serif">complete</span></h2>
+            <p class="lead">Abbiamo uno studio tecnico interno e squadre organizzate per rifare un appartamento intero dall'inizio alla fine. Per rifare solo un bagno o tinteggiare una stanza pagheresti una struttura di coordinamento che non ti serve.</p>
+            <div style="margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--line-l)">
+              <p style="margin:0 0 0.7rem;font-weight:600">Chi c'è dietro Novam</p>
+              <p style="margin:0;color:var(--ink-2);font-size:0.94rem">Lino Pietrocola lavora nell'edilizia a Torino dal 1997. Dal dicembre 2024 l'attività è strutturata in <strong>Stabile S.r.l.</strong>, con ufficio in Via Frejus 41/B a Torino, tecnici interni e showroom partner per la scelta dei materiali.</p>
+            </div>
+          </div>
+
+          <ul class="notdo-list" aria-label="Lavori che Novam non esegue">
+            <li>Solo rifacimento bagno <span>NON ESEGUITO</span></li>
+            <li>Solo posa pavimenti <span>NON ESEGUITO</span></li>
+            <li>Piccole manutenzioni e riparazioni <span>NON ESEGUITO</span></li>
+            <li>Solo tinteggiatura o cartongesso <span>NON ESEGUITO</span></li>
+            <li>Solo fornitura materiali <span>NON ESEGUITO</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="sec sec--sand" id="domande" data-theme="light">
+      <div class="wrap faq-grid">
+        <div>
+          <p class="eyebrow">Risposte dirette</p>
+          <h2>Domande <span class="serif">frequenti</span></h2>
+          <p class="lead">Risposte secche sui costi reali a Torino, sui tempi e sulle pratiche comunali.</p>
+        </div>
+
+        <div class="faq-list">
+          <details open>
+            <summary>Quanto costa ristrutturare un appartamento di 80 m² a Torino?</summary>
+            <p>Con il listino Novam un appartamento di 80 m² parte da 44.000 euro con il pacchetto Smart (550 €/m², senza forniture di finitura), passa a 60.000 euro con il pacchetto Full (750 €/m², inclusi infissi in PVC, porte, ceramiche fino a 25 €/m² e blindato Classe 3), sale a 79.200 euro con l'Excellent (990 €/m², domotica, split e alluminio) e arriva a 96.000 euro con il Royal (1.200 €/m², architetto dedicato, canalizzato e legno/alluminio). Il preventivo esatto viene scritto voce per voce dopo il sopralluogo gratuito.</p>
+          </details>
+          <details>
+            <summary>Vi occupate voi di CILA, SCIA su MUDE Piemonte e bonus fiscali?</summary>
+            <p>Sì. Lo studio tecnico interno prepara il progetto, presenta le pratiche comunali sul portale MUDE Piemonte, aggiorna la scheda catastale, redige l'APE e consegna la documentazione tecnica per la detrazione fiscale. Per il 2027 il disegno di legge di bilancio prevede la proroga del 50% sulla prima casa e del 36% sulle seconde case (tetto 96.000 euro in 10 anni), da verificare sul testo approvato in Gazzetta Ufficiale.</p>
+          </details>
+          <details>
+            <summary>Lavorate anche su palazzi d'epoca e condomini con teleriscaldamento?</summary>
+            <p>Sì. I cantieri pubblicati da Novam sono a Torino (Madonna di Campagna, Cit Turin, Pozzo Strada, Santa Rita, Mirafiori Nord) e a Bruino. [Da confermare con Novam: quanti sono in stabili d'epoca o condomini con teleriscaldamento] Durante il sopralluogo verifichiamo altezze dei soffitti, muri portanti, orari del regolamento condominiale e allaccio al teleriscaldamento prima di fissare prezzo e cronoprogramma.</p>
+          </details>
+          <details>
+            <summary>Cosa succede dopo che lascio il numero?</summary>
+            <p>Ti richiamiamo per una breve telefonata di verifica (comune dell'immobile, metri quadri e periodo previsto per i lavori). Se il progetto rientra nelle ristrutturazioni complete, fissiamo il sopralluogo gratuito con Lino per il rilievo e la preparazione della bozza di progetto con preventivo e cronoprogramma.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACTS + CRM PRE-FILLED LEAD FORM ================= -->
+    <section class="sec sec--dark" id="contatti" data-theme="dark">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="eyebrow">Sopralluogo gratuito · Torino e provincia</p>
+          <h2>Parliamo del tuo <span class="serif">appartamento</span></h2>
+          <p class="lead">Sopralluogo, rilievo, bozza di progetto e preventivo voce per voce sono gratuiti. Puoi anche prenotare una visita di 20 minuti su un cantiere attivo.</p>
+          <div class="contact-info">
+            <div><small>Telefono ufficio</small><a class="mono" href="tel:+390110207307">011 020 7307</a></div>
+            <div><small>WhatsApp diretto</small><a class="mono" href="https://wa.me/393761183306">376 118 33 06</a></div>
+            <div><small>Sede operativa</small><strong>Via Frejus 41/B, 10139 Torino</strong><br /><span style="font-size:0.84rem;color:var(--mute-l)">Lunedì - Venerdì, 09:00 - 13:00 / 14:00 - 18:00</span></div>
+          </div>
+        </div>
+
+        <form class="lead-form" data-form novalidate>
+          <div class="form-summary" data-form-summary hidden></div>
+          <div class="field">
+            <label for="f-nome">Nome *</label>
+            <input id="f-nome" name="nome" type="text" required placeholder="Il tuo nome" />
+          </div>
+          <div class="field">
+            <label for="f-tel">Telefono *</label>
+            <input id="f-tel" name="telefono" type="tel" required placeholder="3xx xxx xxxx" />
+          </div>
+          <div class="field">
+            <label for="f-zona">Quartiere o comune *</label>
+            <input id="f-zona" name="zona" type="text" required placeholder="Es. Crocetta, Cenisia, Collegno" />
+          </div>
+          <div class="field">
+            <label for="f-mq">Superficie indicativa (m²)</label>
+            <input id="f-mq" name="mq" type="number" min="30" max="400" placeholder="80" />
+          </div>
+          <div class="field">
+            <label for="f-pack">Pacchetto di interesse</label>
+            <select id="f-pack" name="pacchetto">
+              <option value="da-valutare">Da valutare al sopralluogo</option>
+              <option value="smart">Smart · 550 €/m²</option>
+              <option value="full">Full · 750 €/m²</option>
+              <option value="excellent">Excellent · 990 €/m²</option>
+              <option value="royal">Royal · 1.200 €/m²</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-kind">Cosa preferisci fare</label>
+            <select id="f-kind" name="richiesta">
+              <option value="sopralluogo">Prenota sopralluogo gratuito</option>
+              <option value="capitolato">Ricevi capitolato su WhatsApp</option>
+              <option value="visita-cantiere">Visita di 20 min su cantiere attivo</option>
+            </select>
+          </div>
+          <div class="field field--full">
+            <button type="submit" class="btn btn--primary" style="width:100%">Invia richiesta gratuita</button>
+          </div>
+          <p class="form-msg" data-form-msg hidden>Anteprima locale: nessun dato inviato. Sul sito live questo modulo invia subito configurazione e contatti nel CRM Novam.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ftr">
+    <div class="wrap">
+      <div class="ftr__top">
+        <div>
+          <img src="assets/logo-novam.webp" alt="Novam Ristrutturazioni" style="height:26px;filter:brightness(0) invert(1);margin-bottom:1rem" />
+          <p style="margin:0;max-width:34ch">Ristrutturazioni complete chiavi in mano a Torino e provincia. Studio tecnico interno e listino al m² pubblico.</p>
+        </div>
+        <div>
+          <h4>Navigazione</h4>
+          <ul>
+            <li><a href="#prezzi">Calcolatore prezzi</a></li>
+            <li><a href="#pacchetti">Confronto 4 pacchetti</a></li>
+            <li><a href="#dietro-i-muri">Dietro i muri</a></li>
+            <li><a href="#garanzie">Garanzie scritte</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Cantieri Torino</h4>
+          <ul>
+            <li><a href="#cantieri">Via Saorgio</a></li>
+            <li><a href="#cantieri">Corso Ferrucci</a></li>
+            <li><a href="#cantieri">Via Sanremo</a></li>
+            <li><a href="#mappa-torino">Mappa completa</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contatti</h4>
+          <ul>
+            <li><a href="tel:+390110207307">011 020 7307</a></li>
+            <li><a href="https://wa.me/393761183306">WhatsApp 376 118 33 06</a></li>
+            <li><a href="mailto:info@novamristrutturazioni.it">info@novamristrutturazioni.it</a></li>
+            <li><a href="https://www.instagram.com/novam__ristrutturazioni/" target="_blank" rel="noopener">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ftr__legal">
+        <span>Novam Ristrutturazioni è un marchio di Stabile S.r.l. · Sede legale Via Frejus 41/A, ufficio 41/B, 10139 Torino · P.IVA 13161720019 · REA TO-1343890 · Cap. soc. [da confermare da visura]</span>
+        <span>Concept v2 · Profilo Marketing</span>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="mob-bar" aria-label="Azioni rapide mobile">
+    <a href="tel:+390110207307">Chiama</a>
+    <a href="https://wa.me/393761183306">WhatsApp</a>
+    <a href="#prezzi">Calcola budget</a>
+  </nav>
+
+  <script src="assets/vendor/leaflet/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
